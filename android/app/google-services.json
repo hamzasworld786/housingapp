@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019116589041",
+    "project_id": "housingapp-c98ee",
+    "storage_bucket": "housingapp-c98ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019116589041:android:20a2c0e78d82b98cde3e50",
+        "android_client_info": {
+          "package_name": "com.example.real_estate_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9QDwKjlyx6UIGwGwJpbtszhLy6I7_MLM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
