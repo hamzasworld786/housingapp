@@ -21,7 +21,7 @@ class LoginView extends StatelessWidget {
                   const SizedBox(height: 80),
 
                   // App Icon or Logo
-                  const Icon(Icons.heart_broken, size: 80, color: Colors.blue),
+                  Image.asset('assets/images/logo.png', width: 80, height: 80),
 
                   const SizedBox(height: 20),
 
